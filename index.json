@@ -73,14 +73,14 @@
     },
     {
       "id": "LushAVCommander",
-      "title": "Lush AV Commander",
-      "notes": "Tracks your Stormpike Guard (or Frostwolf) reputation run by run in Alterac Valley, estimates the runs and time left to Exalted, and gives you a panel of callouts to post to the battleground. Type /avc.",
-      "version": "1.4.1",
+      "title": "Lush BG Commander",
+      "notes": "Tracks your battleground reputations run by run - Alterac Valley, Warsong Gulch, Arathi Basin and Darkspear Islands - estimates the runs and time left to Exalted, and gives you a panel of callouts to post to the battleground. Type /bgc.",
+      "version": "2.0.0",
       "folders": [
         "LushAVCommander"
       ],
-      "url": "https://github.com/Lushbits/lush-mods/releases/download/LushAVCommander-1.4.1-63e3f03d/LushAVCommander-1.4.1.zip",
-      "sha256": "63e3f03dc830935c03963f693d09451d196a284bdba99fa4e92f445db3cce854"
+      "url": "https://github.com/Lushbits/lush-mods/releases/download/LushAVCommander-2.0.0-32a7cb6f/LushAVCommander-2.0.0.zip",
+      "sha256": "32a7cb6fc9fe7e1d8ff644d3a2324771cd09ab8219e5ae10016024cd38536f46"
     }
   ]
 }
