@@ -81,6 +81,17 @@
       ],
       "url": "https://github.com/Lushbits/lush-mods/releases/download/LushAVCommander-2.0.0-32a7cb6f/LushAVCommander-2.0.0.zip",
       "sha256": "32a7cb6fc9fe7e1d8ff644d3a2324771cd09ab8219e5ae10016024cd38536f46"
+    },
+    {
+      "id": "LushProfessions",
+      "title": "Lush Professions",
+      "notes": "Alchemy, Blacksmithing, Enchanting, Engineering, Leatherworking and Tailoring 1-300 routes from wow-professions.com, with your skill, the step you're on, a shopping list and trainers for every character. Panels by the profession window and the auction house: click a step to select its recipe, or a material to buy it. Type /lprof.",
+      "version": "1.0.0",
+      "folders": [
+        "LushProfessions"
+      ],
+      "url": "https://github.com/Lushbits/lush-mods/releases/download/LushProfessions-1.0.0-5862b3b2/LushProfessions-1.0.0.zip",
+      "sha256": "5862b3b2d545720f31449b3424fc3ff0c16f2e35796ba913b7f79f65b1d5a496"
     }
   ]
 }
