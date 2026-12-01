@@ -92,6 +92,17 @@
       ],
       "url": "https://github.com/Lushbits/lush-mods/releases/download/LushProfessions-1.0.0-5862b3b2/LushProfessions-1.0.0.zip",
       "sha256": "5862b3b2d545720f31449b3424fc3ff0c16f2e35796ba913b7f79f65b1d5a496"
+    },
+    {
+      "id": "LushTier05",
+      "title": "Lush Tier 0.5",
+      "notes": "Tracks your class's Tier 0.5 set at level 60: pieces tick off as you get them, with where every Tier 0 piece drops and a shopping list for the rest. Walks you through the whole quest chain with an arrow to the next place you need to go. Type /t05.",
+      "version": "1.0.0",
+      "folders": [
+        "LushTier05"
+      ],
+      "url": "https://github.com/Lushbits/lush-mods/releases/download/LushTier05-1.0.0-0053e6a3/LushTier05-1.0.0.zip",
+      "sha256": "0053e6a370b0b67678c7f139069330425720bd52b39b509beb5d542242d951d5"
     }
   ]
 }
