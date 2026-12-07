@@ -39,17 +39,6 @@
       "sha256": "d40555160bbd29231f582fb21f0a1e3e1613358f40cd3b40268256d9d43938c7"
     },
     {
-      "id": "LushClams",
-      "title": "Lush Clams",
-      "notes": "Opens clams for you as soon as they land in your bags. You choose which items it opens: type /clams for the list.",
-      "version": "1.1.0",
-      "folders": [
-        "LushClams"
-      ],
-      "url": "https://github.com/Lushbits/lush-mods/releases/download/LushClams-1.1.0-2444bd71/LushClams-1.1.0.zip",
-      "sha256": "2444bd718ee2a4dcd150970eb847fdbe3c070a961066e88e4f0dc6da90055022"
-    },
-    {
       "id": "LushTactics",
       "title": "Lush Tactics",
       "notes": "A book of boss tactics and drops for every Forever dungeon and raid, with quick buttons that post a one-line tactic to your group. Type /tactics.",
