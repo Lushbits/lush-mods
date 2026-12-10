@@ -64,12 +64,12 @@
       "id": "LushAVCommander",
       "title": "Lush BG Commander",
       "notes": "Tracks your battleground reputations run by run - Alterac Valley, Warsong Gulch, Arathi Basin and Darkspear Islands - estimates the runs and time left to Exalted, and gives you a panel of callouts to post to the battleground. Type /bgc.",
-      "version": "2.0.0",
+      "version": "2.1.0",
       "folders": [
         "LushAVCommander"
       ],
-      "url": "https://github.com/Lushbits/lush-mods/releases/download/LushAVCommander-2.0.0-32a7cb6f/LushAVCommander-2.0.0.zip",
-      "sha256": "32a7cb6fc9fe7e1d8ff644d3a2324771cd09ab8219e5ae10016024cd38536f46"
+      "url": "https://github.com/Lushbits/lush-mods/releases/download/LushAVCommander-2.1.0-26675ce2/LushAVCommander-2.1.0.zip",
+      "sha256": "26675ce206f1de8216bb5750d6799d27dc9bb004c977c6b8f7a9678eb43bf5e7"
     },
     {
       "id": "LushProfessions",
