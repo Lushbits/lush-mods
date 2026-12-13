@@ -41,13 +41,13 @@
     {
       "id": "LushTactics",
       "title": "Lush Tactics",
-      "notes": "A book of boss tactics and drops for every Forever dungeon and raid, a full Barrow Deeps raid guide, and quick buttons that post a one-line tactic to your group. Type /tactics.",
-      "version": "1.6.1",
+      "notes": "A book of boss tactics and drops for every Forever dungeon and raid, full raid guides for Barrow Deeps and Hyjal Summit, and quick buttons that post a one-line tactic to your group. Type /tactics.",
+      "version": "1.7.0",
       "folders": [
         "LushTactics"
       ],
-      "url": "https://github.com/Lushbits/lush-mods/releases/download/LushTactics-1.6.1-2b23c138/LushTactics-1.6.1.zip",
-      "sha256": "2b23c1380a715b927a9781e585bcc7861d709050d3ded3e551a8f5d0ad983771"
+      "url": "https://github.com/Lushbits/lush-mods/releases/download/LushTactics-1.7.0-51234513/LushTactics-1.7.0.zip",
+      "sha256": "512345133ffffa024c94bfb6cb1bdac09a35819f3970092b2b13ea03e20c7827"
     },
     {
       "id": "LushQoL",
