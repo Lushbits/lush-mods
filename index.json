@@ -96,13 +96,13 @@
     {
       "id": "LushGuild",
       "title": "Lush Guild",
-      "notes": "Your guild in one window: who plays what, professions and recipes, BiS lists, a group finder, raid sign-ups and raid groups, loot history, loans and guild info, shared between guild members who have it. Type /lg.",
-      "version": "1.0.1",
+      "notes": "Your guild in one window: who plays what, professions and recipes, BiS lists, a group finder, raid sign-ups and raid groups, loot history, loans, payments to the guild bank and guild info, shared between guild members who have it. Type /lg.",
+      "version": "1.1.0",
       "folders": [
         "LushGuild"
       ],
-      "url": "https://github.com/Lushbits/lush-mods/releases/download/LushGuild-1.0.1-8183ed6f/LushGuild-1.0.1.zip",
-      "sha256": "8183ed6fa19a17ba99f5038aef9ec29be0ed3d7e1a0f626abaff24a6d979da99"
+      "url": "https://github.com/Lushbits/lush-mods/releases/download/LushGuild-1.1.0-c7de4755/LushGuild-1.1.0.zip",
+      "sha256": "c7de47556babc80a467259b11a6944ca38f51d5bab5bb8fe69a2ba78d2439b99"
     }
   ]
 }
