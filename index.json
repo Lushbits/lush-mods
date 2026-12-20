@@ -9,34 +9,34 @@
       "id": "LushFriends",
       "title": "Lush Friends",
       "notes": "A small list of the friends you pick: their level, white while online, grey while offline. Friends who use Lush Friends show on any character. Give anyone a nickname.",
-      "version": "1.4.0",
+      "version": "1.4.1",
       "folders": [
         "LushFriends"
       ],
-      "url": "https://github.com/Lushbits/lush-mods/releases/download/LushFriends-1.4.0-446167fd/LushFriends-1.4.0.zip",
-      "sha256": "446167fdffaff56f708af7e74609ebba01d4c37e53e654a665ad0661010b64dc"
+      "url": "https://github.com/Lushbits/lush-mods/releases/download/LushFriends-1.4.1-c8e9c246/LushFriends-1.4.1.zip",
+      "sha256": "c8e9c24626b67ee0173adbf5a664e1352739e34a9f64109ee93d929adf565c24"
     },
     {
       "id": "LushKOS",
       "title": "Lush KOS",
-      "notes": "A kill-on-sight list shared with your friends and guild. Right-click an enemy's portrait or type /lkos to add them; you get a sound, an alert and a skull on their nameplate when they're near.",
-      "version": "1.5.1",
+      "notes": "A kill-on-sight list shared with your friends and guild. Target an enemy and type /lkos (or click Add in its window) to add them; you get a sound, an alert and a skull on their nameplate when they're near.",
+      "version": "1.5.2",
       "folders": [
         "LushKOS"
       ],
-      "url": "https://github.com/Lushbits/lush-mods/releases/download/LushKOS-1.5.1-4cdaeb44/LushKOS-1.5.1.zip",
-      "sha256": "4cdaeb44a25e2837f72a3f5a0fd1017d6788e18bdbf2749459f844e356214636"
+      "url": "https://github.com/Lushbits/lush-mods/releases/download/LushKOS-1.5.2-9fee4727/LushKOS-1.5.2.zip",
+      "sha256": "9fee472762f8cd50696a7517778edc419804cdb1e59ccb0f6afa8a1058d9613d"
     },
     {
       "id": "LushCatEnergy",
       "title": "Lush Cat Energy",
       "notes": "Druid power bars: your form's resource big on top, the others under it. Energy marks each ability's cost; Mana shows the five-second rule; combo points on screen and on nameplates.",
-      "version": "1.2.0",
+      "version": "1.2.1",
       "folders": [
         "LushCatEnergy"
       ],
-      "url": "https://github.com/Lushbits/lush-mods/releases/download/LushCatEnergy-1.2.0-d4055516/LushCatEnergy-1.2.0.zip",
-      "sha256": "d40555160bbd29231f582fb21f0a1e3e1613358f40cd3b40268256d9d43938c7"
+      "url": "https://github.com/Lushbits/lush-mods/releases/download/LushCatEnergy-1.2.1-96330e6a/LushCatEnergy-1.2.1.zip",
+      "sha256": "96330e6a516c40da683e3635acfa53098835602d88c3c168335f41eceaf2faf7"
     },
     {
       "id": "LushTactics",
@@ -53,12 +53,12 @@
       "id": "LushQoL",
       "title": "Lush QoL",
       "notes": "Small quality of life things in one place, each switched on by you: a flight timer bar, a compact talent window with a gear set per spec, Lushoguesser (a map quiz), Death Roll, quick-send mail contacts, an item search across your characters (with Syndicator), a grind tracker for one item with a goal, pull timers, ready checks and breaks for your group (/pull, /ready, /break), AH or vendor tags on your bag items (with Auctionator), a self highlight that shows only when you want it, places left for the Explore achievements on the world map, clam opening (Lush Clams lives here now) and Fishing Mode sound presets. Type /lqol.",
-      "version": "1.27.0",
+      "version": "1.27.1",
       "folders": [
         "LushQoL"
       ],
-      "url": "https://github.com/Lushbits/lush-mods/releases/download/LushQoL-1.27.0-36d80e92/LushQoL-1.27.0.zip",
-      "sha256": "36d80e925ed53013050ae903320bde44ce2409711dac53b758d7ab06821c4e8f"
+      "url": "https://github.com/Lushbits/lush-mods/releases/download/LushQoL-1.27.1-88071473/LushQoL-1.27.1.zip",
+      "sha256": "88071473d819cdc4c5372d8f773bad8fe45ecac47023ef6400f0f925923538ef"
     },
     {
       "id": "LushAVCommander",
