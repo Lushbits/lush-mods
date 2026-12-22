@@ -53,12 +53,12 @@
       "id": "LushQoL",
       "title": "Lush QoL",
       "notes": "Small quality of life things in one place, each switched on by you: a flight timer bar, a compact talent window with a gear set per spec, Lushoguesser (a map quiz), Death Roll, quick-send mail contacts, an item search across your characters (with Syndicator), a grind tracker for one item with a goal, pull timers, ready checks and breaks for your group (/pull, /ready, /break), AH or vendor tags on your bag items (with Auctionator), a self highlight that shows only when you want it, places left for the Explore achievements on the world map, clam opening (Lush Clams lives here now) and Fishing Mode sound presets. Type /lqol.",
-      "version": "1.27.1",
+      "version": "1.28.0",
       "folders": [
         "LushQoL"
       ],
-      "url": "https://github.com/Lushbits/lush-mods/releases/download/LushQoL-1.27.1-88071473/LushQoL-1.27.1.zip",
-      "sha256": "88071473d819cdc4c5372d8f773bad8fe45ecac47023ef6400f0f925923538ef"
+      "url": "https://github.com/Lushbits/lush-mods/releases/download/LushQoL-1.28.0-5921f2b3/LushQoL-1.28.0.zip",
+      "sha256": "5921f2b32d5b4a602de62b0935ae990679898dee3c73179bc7800bf2b845fc0c"
     },
     {
       "id": "LushAVCommander",
